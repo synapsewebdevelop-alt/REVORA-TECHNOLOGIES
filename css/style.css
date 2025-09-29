@@ -1,0 +1,575 @@
+.navb {
+  display: flex !important;
+  justify-content: space-between !important;
+  position: fixed;
+  top: 0;
+}
+.navlinks {
+  display: flex;
+  justify-content: center;
+}
+.down-btn {
+  border: none;
+
+  border-radius: 0.5rem;
+
+  padding: 0.4rem;
+  padding-left: 0.7rem;
+  padding-right: 0.7rem;
+}
+.down-btn {
+  position: relative;
+
+  border-radius: 0.7rem;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: lighter;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 1;
+  background: conic-gradient(
+    from 65deg at 50% 50%,
+    #6a5af9,
+    #a855f7,
+    #ec4899,
+    #06b6d4,
+    #6a5af9
+  );
+  transition: all 0.3s ease;
+  overflow: hidden; /* so pseudo stays behind */
+  background-size: 200% 200%;
+}
+
+/* gradient border container */
+.down-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 2px; /* thickness of border */
+  border-radius: inherit;
+  background: conic-gradient(
+    from 65deg at 50% 50%,
+    #6a5af9,
+    #a855f7,
+    #ec4899,
+    #06b6d4,
+    #6a5af9
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background-size: 200% 200%;
+}
+
+/* hover state */
+.down-btn:hover {
+  background: #fff; /* button bg turns white */
+  color: #333; /* text turns dark */
+  transform: scale(1.05);
+}
+
+.down-btn:hover::before {
+  opacity: 1; /* border appears only */
+}
+
+#nav-links {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-right: 0.7rem;
+}
+#nav-links {
+  position: relative;
+  display: inline-block;
+  transition: transform 0.5s ease-in-out;
+}
+#nav-links:hover {
+  transform: scale(1.06);
+}
+#nav-links::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: conic-gradient(
+    from 65deg at 50% 50%,
+    #6a5af9,
+    #a855f7,
+    #ec4899,
+    #06b6d4,
+    #6a5af9
+  );
+  bottom: 0;
+  left: 0;
+  transform: scaleX(0);
+  transition: transform 0.3s ease-out;
+  transform-origin: bottom right;
+}
+#nav-links:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+#heropara {
+  padding-top: 8rem;
+}
+#hero1 {
+  display: flex;
+  justify-content: start;
+}
+#hero2 {
+  display: flex;
+  justify-content: center;
+}
+#hero3 {
+  display: flex;
+  justify-content: end;
+}
+.herobtns {
+  display: flex;
+}
+.downloadbtn {
+  position: relative;
+  margin: 2rem;
+  margin-left: 0;
+  margin-right: 0;
+  padding: 0.7rem 1.5rem;
+  border-radius: 0.7rem;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 1;
+  background: conic-gradient(
+    from 65deg at 50% 50%,
+    #6a5af9,
+    #a855f7,
+    #ec4899,
+    #06b6d4,
+    #6a5af9
+  );
+  transition: all 0.3s ease;
+  overflow: hidden; /* so pseudo stays behind */
+  background-size: 200% 200%;
+}
+
+/* gradient border container */
+.downloadbtn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 3px; /* thickness of border */
+  border-radius: inherit;
+  background: conic-gradient(
+    from 65deg at 50% 50%,
+    #6a5af9,
+    #a855f7,
+    #ec4899,
+    #06b6d4,
+    #6a5af9
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background-size: 200% 200%;
+}
+
+/* hover state */
+.downloadbtn:hover {
+  background: #fff; /* button bg turns white */
+  color: #333; /* text turns dark */
+  transform: scale(1.05);
+}
+
+.downloadbtn:hover::before {
+  opacity: 1; /* border appears only */
+}
+
+.learnmorebtn {
+  margin: 2rem;
+  margin-left: 0.7rem;
+  border-radius: 0.7rem;
+  padding-left: 0.7rem;
+  padding-right: 0.7rem;
+}
+.learnmorebtn {
+  position: relative;
+  margin: 2rem;
+  margin-left: 0.7rem;
+  border-radius: 0.7rem;
+  border: none;
+  color: #333;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 1;
+  background: #fff; /* default white background */
+
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+/* gradient border */
+.learnmorebtn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 3px;
+  border-radius: inherit;
+  background: conic-gradient(
+    from 65deg at 50% 50%,
+    #6a5af9,
+    #a855f7,
+    #ec4899,
+    #06b6d4,
+    #6a5af9
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: -1;
+  opacity: 1; /* visible by default */
+  transition: opacity 0.3s ease;
+  background-size: 200% 200%;
+}
+
+/* hover state */
+.learnmorebtn:hover {
+  background: conic-gradient(
+    from 65deg at 50% 50%,
+    #6a5af9,
+    #a855f7,
+    #ec4899,
+    #06b6d4,
+    #6a5af9
+  );
+  color: #fff;
+  transform: scale(1.05);
+  background-size: 200% 200%;
+}
+
+.learnmorebtn:hover::before {
+  opacity: 0; /* hide border when background is gradient */
+}
+
+.hero-phones {
+  padding-top: 4rem;
+  max-width: 450px; /* shrink container to reduce spacing */
+  height: 420px;
+  position: relative;
+}
+
+/* Phones */
+.phone {
+  position: absolute;
+  width: 280px; /* adjust depending on PNG size */
+  opacity: 0;
+  transform: translateY(150px); /* slide from lower */
+  animation: slideUp 1.2s ease-out forwards;
+}
+
+/* Left Phone */
+.phone-left {
+  left: 8%; /* move closer to center */
+  transform: rotate(-15deg) translateY(150px);
+  animation-delay: 0.2s;
+  z-index: 2;
+  cursor: pointer; /* make sure it overlaps correctly */
+}
+
+/* Right Phone */
+.phone-right {
+  right: 13rem; /* move closer to center */
+  transform: rotate(15deg) translateY(150px);
+  animation-delay: 0.4s;
+  z-index: 1;
+  cursor: pointer;
+}
+.navbar-toggler {
+  position: relative;
+}
+.navbar-toggler .close-icon {
+  font-size: 1.8rem;
+  color: white;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  line-height: 1.2;
+}
+.navbar-toggler {
+  border: none;
+  font-size: 1.8rem;
+}
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+.toggler-icon,
+.toggler-close {
+  font-size: 2rem;
+}
+
+/* FEAUTURES */
+
+.features {
+  padding-top: 7rem;
+}
+.feau-head {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-size: 40px;
+  font-style: normal;
+}
+.fea-list {
+  list-style: none;
+}
+.fea-list li {
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  margin: 1.2rem;
+  margin-left: 5rem;
+  margin-right: 5rem;
+  background-color: #ffffff;
+  padding-left: 3rem;
+  border-radius: 1rem;
+  position: relative;
+  transition: transform 0.4s, box-shadow 0.4s;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.15);
+}
+
+.fea-list li:hover {
+  transform: scale(1.04);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+.fea-list li::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: conic-gradient(45deg, blue, rgb(121, 121, 255), pink violet red);
+  background-position: center;
+  z-index: -10;
+  left: 0;
+  padding: 1.75rem;
+  border-radius: 1rem;
+}
+.card-1,.card-2{
+  box-shadow: 0 5px 10px rgba(42, 124, 53, 0.2);
+  transition: all 0.5s ease-in-out;
+  cursor: url(http://www.rw-designer.com/cursor-extern.php?id=25023), auto;
+}
+.card-1:hover,.card-2:hover{
+  transform: scale(1.10);
+  box-shadow: 0 7px 13px rgba(23, 85, 31, 0.75);
+}
+.main{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+
+}
+.box{
+  border:0.05px solid grey;
+  box-shadow: 0 5px 10px rgba(129, 129, 129, 0.2); 
+  border-radius: 2rem;
+  margin:1.5rem;
+  width:450px;
+  height:200px;
+  background-color: rgb(255, 255, 255);
+}
+.checked{
+  color:orange;
+}
+.subbtn{
+  width:80%;
+  
+}
+.subbtn:hover{
+  transform: scale(1.02);
+  
+}
+a{
+  text-decoration: none;
+  
+}
+
+/* Slide-up animation */
+@keyframes slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(var(--rotate, 0));
+  }
+}
+
+/* RESPONSIVENESS CODE */
+@media (min-width: 1400px) {
+  .home {
+    margin-bottom: 3rem;
+  }
+  .box{
+    width:600px;
+  }
+}
+@media (max-width: 2000px) {
+  .phone-right {
+    right: 22rem;
+  }
+}
+@media (max-width: 1800px) {
+  .phone-right {
+    right: 18rem;
+  }
+  .phone-left {
+    left: 5rem;
+  }
+}
+@media (max-width: 1700px) {
+  .phone-right {
+    right: 12rem;
+  }
+  .phone-left {
+    left: 5rem;
+  }
+}
+@media (max-width: 1500px) {
+  .phone-right {
+    right: 8rem;
+  }
+}
+@media (max-width: 1366px) {
+  .phone-right {
+    right: 7rem;
+  }
+}
+@media (max-width: 1200px) {
+  .phone-right {
+    right: 6rem;
+  }
+  .phone {
+    width: 220px;
+  }
+}
+@media (max-width: 1080px) {
+  .phone-right {
+    right: 4rem;
+  }
+  .phone {
+    width: 210px;
+  }
+}
+@media (max-width: 990px) {
+  #btn-main {
+    display: none;
+    width: 0;
+  }
+  .down-btn {
+    display: none;
+  }
+  .navlinks {
+    z-index: 1000;
+  }
+  #heropara {
+    padding-top: 4rem;
+    display: block;
+    justify-content: center;
+    justify-items: center;
+  }
+  #hero1 {
+    display: flex;
+    justify-content: center;
+  }
+  #hero3 {
+    display: flex;
+    justify-content: center;
+  }
+  .hero-phones {
+    padding-top: 1rem;
+  }
+  .navlinks {
+    width: 100%;
+    display: flex;
+
+    justify-content: end;
+    right: 0px;
+  }
+  .features {
+    padding-top: 2rem;
+  }
+}
+
+@media (max-width: 850px) {
+  .phone-right {
+    right: 3rem;
+  }
+  .phone {
+    width: 205px;
+  }
+}
+
+@media (max-width: 762px) {
+  .phone-right {
+    right: 9rem;
+  }
+  .phone-left {
+    left: 8rem;
+  }
+}
+@media (max-width: 678px) {
+  .phone-right {
+    right: 9rem;
+  }
+  .phone-left {
+    left: 8rem;
+  }
+  .phone {
+    width: 200px;
+  }
+  .fea-list li {
+    font-size: 14px;
+    min-height: fit-content;
+    height: 80px;
+    display: flex;
+    text-align: center;
+    min-width: 15rem;
+    padding: 1rem;
+  }
+}
+@media (max-width: 500px) {
+  .phone-right {
+    right: 2.8rem;
+  }
+  .phone-left {
+    left: 2.8rem;
+  }
+  .phone {
+    width: 180px;
+  }
+  .features {
+    padding-top: 0rem;
+    margin: 0;
+  }
+  .fea-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
